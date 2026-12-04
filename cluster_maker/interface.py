@@ -80,7 +80,7 @@ def run_clustering(
     X = X_df.to_numpy(dtype=float)
 
     if standardise:
-        standardise_features(X)
+        X = standardise_features(X)
     
 
     # Run clustering

@@ -46,7 +46,7 @@ if __name__ == "__main__":
     Z = pca.fit_transform(X_std)
     
     # Select principal components
-    indices = np.argsort(pca.explained_variance_ratio_)
+    indices = np.argsort(pca.explained_variance_ratio_)[::-1]
     Z_reduced = Z[:, indices[:2]]
     
     # K-means clustering

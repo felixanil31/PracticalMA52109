@@ -50,7 +50,7 @@ if __name__ == "__main__":
     Z_reduced = Z[:, indices[:2]]
     
     # K-means clustering
-    labels, centroids = kmeans(X_std, k=3, random_state=42)
+    labels, centroids = kmeans(Z_reduced, k=3, random_state=42)
     
     # Plot reduced data with cluster membership and centroids
     plt.figure(figsize=(7, 6))

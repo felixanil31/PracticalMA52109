@@ -18,4 +18,5 @@ What the finished script does is it reads a CSV dataset, takes the four numerica
 To investigate how data dispersion affects the 2D spatial footprint of K-means clusters, synthetic 2D datasets of 300 points were generated around three fixed cluster centres at (0, 0), (8, 0), and (4, 7) using define_dataframe_structure and 'simulate_data' from 'cluster_maker.dataframe_builder'. The Gaussian standard deviation parameter 'cluster_std' was varied across 12 evenly spaced values from 0.20 to 3.50. For each dispersion level, cluster_maker.algorithms.kmeans was applied to partition the points, and the 2D area of each resulting cluster was measured via the convex hull enclosing its assigned points.
 
 ## Findings
-1. **Non-linear growth of cluster area:** As 'cluster_std' increases, both the mean and total convex hull area grow rapidly and non-linearly. Geometrically, because linear spread in 2D scales proportionally to sigma, the area enclosed by the outer points scales approximately with sigma^2.
+1. Non-linear growth of cluster area: 
+As 'cluster_std' increases, both the mean and total convex hull area grow rapidly and non-linearly. Geometrically, because linear spread in 2D scales proportionally to sigma, the area enclosed by the outer points scales approximately with sigma^2.

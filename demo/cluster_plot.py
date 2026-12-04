@@ -54,8 +54,9 @@ if __name__ == "__main__":
     
     # Plot reduced data with cluster membership and centroids
     plt.figure(figsize=(7, 6))
-    plt.scatter(Z_reduced[:, 0], Z_reduced[:, 1], c=range(len(labels)), cmap='viridis', s=15)
+    plt.scatter(Z_reduced[:, 0], Z_reduced[:, 1], c=labels, cmap='viridis', s=15)
     plt.scatter(centroids[:, 0], centroids[:, 1], c='red', marker='x', s=100, label='Centroids')
+    plt.legend()
     plt.xlabel("PC1")
     plt.ylabel("PC2")
     plt.title("Clustering after dimensionality reduction")

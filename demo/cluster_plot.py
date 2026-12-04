@@ -43,7 +43,7 @@ if __name__ == "__main__":
     
     # Perform principal component analysis and "rotate" components
     pca = PCA(n_components=4)
-    Z = pca.fit_transform(X)
+    Z = pca.fit_transform(X_std)
     
     # Select principal components
     indices = np.argsort(pca.explained_variance_ratio_)

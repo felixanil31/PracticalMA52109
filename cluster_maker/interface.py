@@ -80,7 +80,7 @@ def run_clustering(
     X = X_df.to_numpy(dtype=float)
 
     if standardise:
-        X = standardise_features(X)
+        X =  standardise_features(X)
     
 
     # Run clustering
@@ -103,7 +103,7 @@ def run_clustering(
 
     # Add labels to DataFrame
     df = df.copy()
-    df["cluster"] = np.sort(labels)
+    df["cluster"] = labels
 
     # Export if requested
     if output_path is not None:
